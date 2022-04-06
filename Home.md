@@ -1,6 +1,6 @@
 ![LostHeroes Logo](https://github.com/walterlivingston/LostHeroes/blob/8cc3ccb7db9c52d75688414378f5be0cf30f009a/src/main/resources/logo.png)
 
-# Welcome to the LostHeroes Mod Wiki
+# Welcome to the LostHeroes Mod Wiki[IN PROGRESS]
 
 This is a mod for the Java Edition of Minecraft that adds elements of Greek Mythology to the game based on Rick Riordan's Percy Jackson and Heroes of Olympus series.
 
