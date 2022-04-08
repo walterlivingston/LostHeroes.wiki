@@ -1,4 +1,4 @@
-**LostHeroes Wiki**
+[**LostHeroes Wiki**](https://github.com/walterlivingston/LostHeroes/wiki)
 * Get Started
 * Altars
 * Mythical Weapons
