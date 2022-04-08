@@ -4,7 +4,7 @@
 * Mythical Weapons
 
 **Gods**
-* Zeus
+* [Zeus](https://github.com/walterlivingston/LostHeroes/wiki/Zeus)
 * Poseidon
 * Hades
 * Athena
