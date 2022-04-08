@@ -5,7 +5,7 @@
 
 **Gods**
 * [Zeus](https://github.com/walterlivingston/LostHeroes/wiki/Zeus)
-* Poseidon
+* [Poseidon](https://github.com/walterlivingston/LostHeroes/wiki/Poseidon)
 * Hades
 * Athena
 * Ares
