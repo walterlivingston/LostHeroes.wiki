@@ -1,7 +1,7 @@
 [**LostHeroes Wiki**](https://github.com/walterlivingston/LostHeroes/wiki)
-[* Get Started](https://github.com/walterlivingston/LostHeroes/wiki/Get-Started)
-[* Altars & Blessings](https://github.com/walterlivingston/LostHeroes/wiki/Altars-&-Blessings)
-[* Mythical Objects & Weapons](https://github.com/walterlivingston/LostHeroes/wiki/Mythical-Objects-&-Weapons)
+* [Get Started](https://github.com/walterlivingston/LostHeroes/wiki/Get-Started)
+* [Altars & Blessings](https://github.com/walterlivingston/LostHeroes/wiki/Altars-&-Blessings)
+* [Mythical Objects & Weapons](https://github.com/walterlivingston/LostHeroes/wiki/Mythical-Objects-&-Weapons)
 
 **Gods**
 * [Zeus](https://github.com/walterlivingston/LostHeroes/wiki/Zeus)
